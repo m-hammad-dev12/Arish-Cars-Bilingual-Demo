@@ -1,0 +1,224 @@
+[
+  {
+    "id": "corolla-front",
+    "title": "Toyota Corolla E170 — front view",
+    "photographer": "Umar Farooq",
+    "sourceUrl": "https://unsplash.com/photos/a-car-driving-down-a-street-next-to-a-forest-D0a58MgNeN0",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "files": [
+      "toyota-corolla-2.webp"
+    ],
+    "changes": "Resized and compressed to WebP; no compositional edits.",
+    "titleAr": "تويوتا كورولا إي ١٧٠ — منظر أمامي"
+  },
+  {
+    "id": "corolla-rear",
+    "title": "Toyota Corolla E170 — rear view",
+    "photographer": "Mohammad Fathollahi",
+    "sourceUrl": "https://unsplash.com/photos/a-white-car-is-leaving-a-parking-garage-ebXSlDQ-Vtc",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "files": [
+      "toyota-corolla-1.webp"
+    ],
+    "changes": "Resized and compressed to WebP; no compositional edits.",
+    "titleAr": "تويوتا كورولا إي ١٧٠ — منظر خلفي"
+  },
+  {
+    "id": "camry-front",
+    "title": "Toyota Camry — front three-quarter view",
+    "photographer": "Kevin Bonilla",
+    "sourceUrl": "https://unsplash.com/photos/silver-sedan-parked-on-road-during-daytime-YPfnvLc3bbQ",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "files": [
+      "toyota-camry-1.webp"
+    ],
+    "changes": "Resized and compressed to WebP; no compositional edits.",
+    "titleAr": "تويوتا كامري — منظر أمامي بزاوية جانبية"
+  },
+  {
+    "id": "camry-night",
+    "title": "Toyota Camry — evening view",
+    "photographer": "Kevin Bonilla",
+    "sourceUrl": "https://unsplash.com/photos/a-car-parked-in-a-parking-lot-at-night-uKl1mdqs12Q",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "files": [
+      "toyota-camry-2.webp"
+    ],
+    "changes": "Resized and compressed to WebP; no compositional edits.",
+    "titleAr": "تويوتا كامري — منظر ليلي"
+  },
+  {
+    "id": "elantra-driving",
+    "title": "Hyundai Elantra N — on the road",
+    "photographer": "Hyundai Motor Group",
+    "sourceUrl": "https://unsplash.com/photos/a-blue-car-driving-down-a-road-next-to-a-wall-2U3-eg34oHg",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "files": [
+      "hyundai-elantra-2.webp"
+    ],
+    "changes": "Resized and compressed to WebP; no compositional edits.",
+    "titleAr": "هيونداي إلنترا إن — على الطريق"
+  },
+  {
+    "id": "elantra-front",
+    "title": "Hyundai Elantra N — studio front view",
+    "photographer": "Hyundai Motor Group",
+    "sourceUrl": "https://unsplash.com/photos/a-car-is-shown-in-the-dark-with-its-lights-on-VKp2zCaS0BE",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "files": [
+      "hyundai-elantra-1.webp"
+    ],
+    "changes": "Resized and compressed to WebP; no compositional edits.",
+    "titleAr": "هيونداي إلنترا إن — منظر أمامي داخل استوديو"
+  },
+  {
+    "id": "tucson-bridge",
+    "title": "Hyundai Tucson — three-quarter view",
+    "photographer": "Hyundai Motor Group",
+    "sourceUrl": "https://unsplash.com/photos/a-grey-suv-parked-in-a-parking-lot-37-uFwiQLwY",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "files": [
+      "hyundai-tucson-2.webp"
+    ],
+    "changes": "Resized and compressed to WebP; no compositional edits.",
+    "titleAr": "هيونداي توسان — منظر بزاوية جانبية"
+  },
+  {
+    "id": "tucson-building",
+    "title": "Hyundai Tucson — front view",
+    "photographer": "Hyundai Motor Group",
+    "sourceUrl": "https://unsplash.com/photos/a-black-suv-parked-in-front-of-a-building-s-kdT21swvA",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "files": [
+      "hyundai-tucson-1.webp"
+    ],
+    "changes": "Resized and compressed to WebP; no compositional edits.",
+    "titleAr": "هيونداي توسان — منظر أمامي"
+  },
+  {
+    "id": "cla-front",
+    "title": "Mercedes-Benz CLA — front three-quarter view",
+    "photographer": "Emanuel Turbuc",
+    "sourceUrl": "https://unsplash.com/photos/a-black-mercedes-cla-parked-in-front-of-a-building-zHPqIoxgvU0",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "files": [
+      "mercedes-cla-1.webp"
+    ],
+    "changes": "Resized and compressed to WebP; no compositional edits.",
+    "titleAr": "مرسيدس بنز سي إل إيه — منظر أمامي بزاوية جانبية"
+  },
+  {
+    "id": "cla-side",
+    "title": "Mercedes-Benz CLA — second exterior view",
+    "photographer": "Emanuel Turbuc",
+    "sourceUrl": "https://unsplash.com/photos/a-black-mercedes-cla-parked-on-the-side-of-the-road-FASWJVTtj_4",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "files": [
+      "mercedes-cla-2.webp"
+    ],
+    "changes": "Resized and compressed to WebP; no compositional edits.",
+    "titleAr": "مرسيدس بنز سي إل إيه — منظر خارجي آخر"
+  },
+  {
+    "id": "e-class-landscape",
+    "title": "Mercedes-Benz E-Class — mountain landscape",
+    "photographer": "Dextar Studio",
+    "sourceUrl": "https://unsplash.com/photos/a-teal-sedan-parked-on-a-gravel-road-with-mountains-2iUChDnb-q4",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "files": [
+      "mercedes-e-class-1.webp",
+      "hero-car.webp"
+    ],
+    "changes": "Resized and compressed to WebP; no compositional edits.",
+    "titleAr": "مرسيدس بنز الفئة إي — منظر جبلي"
+  },
+  {
+    "id": "e-class-front",
+    "title": "Mercedes-Benz E-Class — front view at sunset",
+    "photographer": "Dextar Studio",
+    "sourceUrl": "https://unsplash.com/photos/dark-electric-car-parked-on-dirt-road-at-sunset-tR0-pRW6X_E",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "files": [
+      "mercedes-e-class-2.webp"
+    ],
+    "changes": "Resized and compressed to WebP; no compositional edits.",
+    "titleAr": "مرسيدس بنز الفئة إي — منظر أمامي عند الغروب"
+  },
+  {
+    "id": "bmw-3-landscape",
+    "title": "BMW 3 Series F30 — three-quarter view",
+    "photographer": "Yuvraj Singh",
+    "sourceUrl": "https://unsplash.com/photos/black-bmw-vehicle-RjjEmr24h-M",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "files": [
+      "bmw-3-series-2.webp"
+    ],
+    "changes": "Resized and compressed to WebP; no compositional edits.",
+    "titleAr": "بي إم دبليو الفئة الثالثة إف ٣٠ — منظر بزاوية جانبية"
+  },
+  {
+    "id": "bmw-3-portrait",
+    "title": "BMW 3 Series F30 — autumn exterior",
+    "photographer": "Yuvraj Singh",
+    "sourceUrl": "https://unsplash.com/photos/black-bmw-3-series-sedan-parked-beside-tree-fiEhVRWA5d0",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "files": [
+      "bmw-3-series-1.webp"
+    ],
+    "changes": "Resized and compressed to WebP; no compositional edits.",
+    "titleAr": "بي إم دبليو الفئة الثالثة إف ٣٠ — صورة خارجية في الخريف"
+  },
+  {
+    "id": "bmw-x5-side",
+    "title": "BMW X5 E70 — three-quarter view",
+    "photographer": "Daniel Gutko",
+    "sourceUrl": "https://unsplash.com/photos/a-black-bmw-x5-parked-on-the-side-of-the-road-tShF65IfzHg",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "files": [
+      "bmw-x5-1.webp"
+    ],
+    "changes": "Resized and compressed to WebP; no compositional edits.",
+    "titleAr": "بي إم دبليو إكس ٥ إي ٧٠ — منظر بزاوية جانبية"
+  },
+  {
+    "id": "bmw-x5-front",
+    "title": "BMW X5 E70 — front view",
+    "photographer": "Daniel Gutko",
+    "sourceUrl": "https://unsplash.com/photos/the-front-of-a-black-bmw-x5-parked-in-the-grass-gzE1lPQuQjM",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "files": [
+      "bmw-x5-2.webp"
+    ],
+    "changes": "Resized and compressed to WebP; no compositional edits.",
+    "titleAr": "بي إم دبليو إكس ٥ إي ٧٠ — منظر أمامي"
+  },
+  {
+    "id": "shipping-port",
+    "title": "Container ship in Vancouver — illustrative shipping image",
+    "photographer": "Daniel Miksha",
+    "sourceUrl": "https://unsplash.com/photos/cargo-ship-loaded-with-colorful-containers-at-a-port-w8VfTO3TGs8",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "files": [
+      "shipping-port.webp"
+    ],
+    "changes": "Resized and compressed to WebP; no compositional edits.",
+    "titleAr": "سفينة حاويات في فانكوفر — صورة توضيحية للشحن"
+  }
+]
